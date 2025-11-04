@@ -40,6 +40,7 @@ It is ideal for clinics, hospitals, or online appointment applications.
 ---
 
 ## Author
-**Your Name**  
-GitHub: `https://github.com/YourUserName`
+**CodeWithMe**
+GitHub Profile: https://github.com/CodeWithMe
+
 
