@@ -41,6 +41,7 @@ It is ideal for clinics, hospitals, or online appointment applications.
 
 ## Author
 **CodeWithMe**
-GitHub Profile: https://github.com/CodeWithMe
+GitHub Profile:https://github.com/sumathipk0513-afk/medilink-sql-database
+
 
 
